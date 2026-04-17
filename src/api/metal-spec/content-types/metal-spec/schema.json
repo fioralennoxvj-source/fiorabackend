@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "metal_specs",
+  "info": {
+    "singularName": "metal-spec",
+    "pluralName": "metal-specs",
+    "displayName": "Metal Spec"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "Gold",
+        "Rose Gold",
+        "White Gold"
+      ]
+    },
+    "purity": {
+      "type": "enumeration",
+      "enum": [
+        "KT14",
+        "KT18",
+        "KT22"
+      ]
+    },
+    "color": {
+      "type": "enumeration",
+      "enum": [
+        "Yellow",
+        "White",
+        "Rose"
+      ]
+    }
+  }
+}

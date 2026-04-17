@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order"
+  },
+  "attributes": {
+    "transactionId": {
+      "type": "string"
+    },
+    "paymentMethod": {
+      "type": "enumeration",
+      "enum": [
+        "Stripe",
+        "WireTransfer"
+      ]
+    },
+    "totalAmount": {
+      "type": "decimal"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "Pending",
+        "Paid",
+        "Shipped",
+        "Delivered",
+        "Cancelled"
+      ]
+    },
+    "customerDetails": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "collectionType",
+  "collectionName": "certifications",
+  "info": { "singularName": "certification", "pluralName": "certifications", "displayName": "Certification" },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "lab": { "type": "enumeration", "enum": ["GIA", "IGI", "HRD"] },
+    "certificate_number": { "type": "string" },
+    "certificate_file": { "type": "media", "multiple": false, "allowedTypes": ["images", "files"] }
+  }
+}

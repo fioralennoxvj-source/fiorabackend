@@ -1,0 +1,60 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_variants",
+  "info": {
+    "singularName": "product-variant",
+    "pluralName": "product-variants",
+    "displayName": "Product Variant"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "product": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::product.product",
+      "inversedBy": "variants"
+    },
+    "sku": {
+      "type": "string",
+      "unique": true
+    },
+    "price": {
+      "type": "decimal"
+    },
+    "stock": {
+      "type": "integer"
+    },
+    "diamond_spec": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::diamond-spec.diamond-spec"
+    },
+    "metal_spec": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::metal-spec.metal-spec"
+    },
+    "ring_size": {
+      "type": "string"
+    },
+    "weight": {
+      "type": "decimal"
+    },
+    "variant_images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "variant_video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    }
+  }
+}
